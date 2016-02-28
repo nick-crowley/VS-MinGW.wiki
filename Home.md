@@ -9,3 +9,4 @@ Visual Studio does not perform builds itself, but rather delegates the process t
 
 To install the toolsets, simply copy over the whole 'MinGW' and/or 'TDM-MinGW' folders from this repository into the platform folders shown above.
 ### Configuration
+Once installed, navigate to 'Configuration Manager' inside Visual Studio and add the relevant platform toolset (click the 'Platform' drop-down for the desired project and click '<New>...'). This will add the platform toolset(s) to a particular project, allowing you to customize its settings in the ordinary project property pages. Navigate to those pages, select the new platform from the drop-down, open the 'VC++ Directories' page and fill in the correct folders in the 'MinGW Installation' and 'LLVM Installation' fields.
